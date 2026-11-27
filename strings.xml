@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JSJ AI</string>
+    <string name="jarvis_title">JSJ AI — Sovereign Intelligence OS</string>
+    <string name="greeting_default">Good Morning, Sohil</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "JSJ AI V21.1.2",
+  "description": "JSJ AI V21.1.2 Final Polish & Android Readiness: Hardened Top-Edge Gesture State Machine, Zero-Bypass Sovereign Security Gate, Explicit Emergency Stop Recovery Flow, and Physical Android Test Checklist.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

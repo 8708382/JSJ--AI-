@@ -1,0 +1,108 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Definitions for gradients and drop shadows -->
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#050816" />
+      <stop offset="100%" stop-color="#010206" />
+    </radialGradient>
+    <linearGradient id="neonRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="50%" stop-color="#7B61FF" />
+      <stop offset="100%" stop-color="#00FF88" />
+    </linearGradient>
+    <linearGradient id="helmetGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+    <linearGradient id="metalChrome" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="25%" stop-color="#e2e8f0" />
+      <stop offset="50%" stop-color="#00E5FF" />
+      <stop offset="75%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#7B61FF" />
+    </linearGradient>
+    <linearGradient id="sGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="50%" stop-color="#7B61FF" />
+      <stop offset="100%" stop-color="#00FF88" />
+    </linearGradient>
+    <linearGradient id="textGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#7B61FF" />
+    </linearGradient>
+    <filter id="glowFilter" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="ringGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Dark Cosmic Background Card -->
+  <rect width="512" height="512" rx="64" fill="url(#bgGlow)" />
+
+  <!-- Outer Neon Ring with Glow -->
+  <circle cx="256" cy="245" r="154" stroke="url(#neonRing)" stroke-width="4.5" filter="url(#ringGlow)" opacity="0.9" />
+  
+  <!-- Subtle accent dots and helper star -->
+  <path d="M378 132 L381 143 L392 146 L381 149 L378 160 L375 149 L364 146 L375 143 Z" fill="#00E5FF" opacity="0.8" />
+  <circle cx="405" cy="144" r="2" fill="#00FF88" />
+  <circle cx="399" cy="158" r="1.5" fill="#7B61FF" />
+
+  <!-- ROBOT HEAD / HELMET COGNITIVE AVATAR -->
+  <g id="robot-avatar" transform="translate(0, -6)">
+    <!-- Headphones - Left -->
+    <rect x="195" y="128" width="14" height="34" rx="7" fill="url(#helmetGrad)" stroke="#475569" stroke-width="1.5" />
+    <!-- Headphones - Right -->
+    <rect x="303" y="128" width="14" height="34" rx="7" fill="url(#helmetGrad)" stroke="#475569" stroke-width="1.5" />
+    <!-- Headphone Arch top -->
+    <path d="M204 128 C204 95, 308 95, 308 128" stroke="url(#helmetGrad)" stroke-width="6" fill="none" />
+    
+    <!-- Helmet Main Dome -->
+    <circle cx="256" cy="146" r="48" fill="url(#helmetGrad)" stroke="#475569" stroke-width="1.5" />
+    
+    <!-- Helmet Face Visor screen -->
+    <ellipse cx="256" cy="148" rx="36" ry="26" fill="#050816" stroke="#00E5FF" stroke-width="1.5" />
+    
+    <!-- Neon Glowing Visor Eyes (Robot Face) -->
+    <path d="M232 148 C232 144, 248 144, 248 148 C248 152, 232 152, 232 148 Z" fill="#00E5FF" filter="url(#ringGlow)" />
+    <path d="M264 148 C264 144, 280 144, 280 148 C280 152, 264 152, 264 148 Z" fill="#00E5FF" filter="url(#ringGlow)" />
+  </g>
+
+  <!-- JSJ TEXT BRAND TYPEFACE (HIGH END CHROME & GRADIENT) -->
+  <g id="jsj-text" transform="translate(0, 18)">
+    <!-- "J" - Left Character (Chrome finish with shadows) -->
+    <path d="M165 240 L195 240 L195 186 L145 186 L145 200 L180 200 L180 240 C180 252, 172 258, 160 258 C148 258, 140 252, 140 240 L126 240 C126 260, 140 270, 160 270 C180 270, 195 260, 195 240 Z" fill="url(#metalChrome)" />
+    
+    <!-- "S" - Center Ribbon Graphic in high end purple-cyan gradient -->
+    <path d="M208 186 H268 L244 214 H216 C208 214, 204 220, 204 226 C204 232, 212 238, 222 238 H276 L252 266 H192 L216 238 H244 C252 238, 256 232, 256 226 C256 220, 248 214, 238 214 H184 Z" fill="url(#sGrad)" filter="url(#ringGlow)" />
+    
+    <!-- "J" - Right Character (Chrome finish) -->
+    <path d="M305 240 L335 240 L335 186 L285 186 L285 200 L320 200 L320 240 C320 252, 312 258, 300 258 C288 258, 280 252, 280 240 L266 240 C266 260, 280 270, 300 270 C320 270, 335 260, 335 240 Z" fill="url(#metalChrome)" transform="translate(42, 0)" />
+  </g>
+
+  <!-- CIRCUIT CONNECTORS & "AI" -->
+  <g id="circuit-ai" transform="translate(0, 10)">
+    <!-- Left Wire -->
+    <line x1="160" y1="316" x2="208" y2="316" stroke="#00E5FF" stroke-width="2" />
+    <circle cx="160" cy="316" r="3.5" fill="#00E5FF" />
+    
+    <!-- "AI" Elegant modern lettering -->
+    <text x="256" y="324" fill="#ffffff" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="900" font-size="28" text-anchor="middle" letter-spacing="4">AI</text>
+    
+    <!-- Right Wire -->
+    <line x1="304" y1="316" x2="352" y2="316" stroke="#00E5FF" stroke-width="2" />
+    <circle cx="352" cy="316" r="3.5" fill="#00E5FF" />
+  </g>
+
+  <!-- "V30" Glowing Neon Sub-label -->
+  <text x="256" y="375" fill="url(#textGlow)" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="800" font-size="34" text-anchor="middle" letter-spacing="6" filter="url(#ringGlow)">V30</text>
+
+  <!-- Bottom Core Slogan: "ONE AI. UNLIMITED INTELLIGENCE." -->
+  <text x="256" y="440" fill="#a5f3fc" font-family="'Plus Jakarta Sans', 'system-ui', sans-serif" font-weight="800" font-size="15" text-anchor="middle" letter-spacing="4.5" opacity="0.95">ONE AI. UNLIMITED INTELLIGENCE.</text>
+  
+  <!-- Underline decorative glow bar -->
+  <path d="M150 460 Q256 472 362 460" stroke="url(#textGlow)" stroke-width="2.5" fill="none" opacity="0.8" filter="url(#ringGlow)" />
+</svg>
